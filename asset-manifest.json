@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/love-vibe-app/static/css/main.b48770a8.css",
+    "main.js": "/love-vibe-app/static/js/main.e4494da6.js",
+    "static/js/453.a87bcd90.chunk.js": "/love-vibe-app/static/js/453.a87bcd90.chunk.js",
+    "index.html": "/love-vibe-app/index.html",
+    "main.b48770a8.css.map": "/love-vibe-app/static/css/main.b48770a8.css.map",
+    "main.e4494da6.js.map": "/love-vibe-app/static/js/main.e4494da6.js.map",
+    "453.a87bcd90.chunk.js.map": "/love-vibe-app/static/js/453.a87bcd90.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b48770a8.css",
+    "static/js/main.e4494da6.js"
+  ]
+}
